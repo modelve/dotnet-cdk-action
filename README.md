@@ -4,7 +4,7 @@ GitHub Action allow you to run AWS-CDK commands such as `cdk deploy` and `cdk di
 
 ## Supported language
 
-- .NET 8.0
+- .NET 10.0
 
 ## Example usage
 
@@ -17,7 +17,7 @@ jobs:
     steps:
 
       - name: cdk diff
-        uses: modelve/dotnet-cdk-action@v1
+        uses: modelve/dotnet-cdk-action@v2
         with:
           cdk_subcommand: 'diff'
           actions_comment: true
@@ -27,7 +27,7 @@ jobs:
           AWS_DEFAULT_REGION: 'ap-northeast-1'
 
       - name: cdk deploy
-        uses: modelve/dotnet-cdk-action@v1
+        uses: modelve/dotnet-cdk-action@v2
         with:
           cdk_subcommand: 'deploy'
           cdk_stack: 'stack1'
@@ -39,7 +39,7 @@ jobs:
           AWS_DEFAULT_REGION: 'ap-northeast-1'
 
       - name: cdk synth
-        uses: modelve/dotnet-cdk-action@v1
+        uses: modelve/dotnet-cdk-action@v2
         with:
           cdk_subcommand: 'synth'
           cdk_version: '1.16.2'
@@ -74,7 +74,7 @@ jobs:
           AWS_DEFAULT_REGION: 'ap-northeast-1'
 
       - name: cdk diff
-        uses: P47Phoenix/dotnet-cdk-action@v1
+        uses: P47Phoenix/dotnet-cdk-action@v2
         with:
           cdk_subcommand: 'diff'
 ```
