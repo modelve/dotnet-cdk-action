@@ -1,5 +1,5 @@
 # Container image that runs your code
-FROM mcr.microsoft.com/dotnet/sdk:8.0-alpine AS base
+FROM mcr.microsoft.com/dotnet/sdk:10.0-alpine AS base
 
 RUN apk --update --no-cache add bash esbuild nodejs npm
 
